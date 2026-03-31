@@ -1,0 +1,15 @@
+# Bibliotecas principais para reconhecimento facial
+face_recognition==1.3.0
+dlib==19.24.2
+
+# Processamento de imagem e visão computacional
+opencv-python==4.10.0.84
+
+# Suporte matemático e manipulação de arrays
+numpy==1.26.4
+
+# Classificador (ML_model_faces.py)
+scikit-learn>=1.3.0
+
+# Opcional: para manipulação de caminhos de arquivos
+pathlib
